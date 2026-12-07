@@ -126,11 +126,14 @@ client.close()
 ```
 OUTPUT: server-side
 ```
+```
 <img width="442" height="170" alt="714721124-271c61f7-bf1a-4c57-88b4-1f23b7503ca9" src="https://github.com/user-attachments/assets/63b28b9a-366e-4824-82c3-2f46b1f4a579" />
+
 ```
 client- side:
 ```
 <img width="471" height="186" alt="714721433-86166969-94f0-45e0-b156-a3b1bd51fc9b" src="https://github.com/user-attachments/assets/f7387270-7337-4172-b191-70c997a62d4f" />
+```
 ```
 ## Result:
 
